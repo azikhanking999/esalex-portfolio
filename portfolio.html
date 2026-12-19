@@ -98,6 +98,10 @@ a:focus-visible, button:focus-visible, [role="button"]:focus-visible { outline: 
 .pills .p4 { border-style: dashed; border-color: var(--muted); }
 .pills .p6 b { background: var(--ink); color: var(--ground); }
 .pills .p7 b { background: var(--sun); color: #1B1500; }
+.s8 { --c: #14151C; --on: #F4F4EE; --acc: #C8F03C; --acc-on: #14151C; }
+.s8 .tile .open img { object-fit: contain; background: #0E0F14; }
+.s8 .flow li::before { background: var(--acc); color: var(--acc-on); }
+.pills .p8 b { background: #14151C; color: #C8F03C; }
 .s7 { --c: #1B2A5E; --on: #FFFFFF; --acc: #1B2A5E; --acc-on: #FFFFFF; }
 :root[data-theme="dark"] .s7 { --acc: #8EA0FF; --acc-on: #0F1115; }
 .s7 .flow li::before { background: var(--acc); color: var(--acc-on); }
@@ -533,12 +537,13 @@ footer p { max-width: 74ch; }
       <a class="p4" href="#auto"><b>04</b>Amazon operations, building</a>
       <a class="p5" href="#storefront"><b>05</b>Pacron Brand Store</a>
       <a class="p6" href="#store"><b>06</b>AI-run print shop store</a>
-      <a class="p7" href="#motion"><b>07</b>Motion graphics</a>
+      <a class="p8" href="#orders"><b>07</b>Order-to-print automation</a>
+      <a class="p7" href="#motion"><b>08</b>Motion graphics</a>
     </nav>
   </header>
 
   <nav class="snav" id="snav" aria-label="Jump to a section">
-    <a href="#top">Top</a><a href="#history">Experience</a><a href="#tools">Tools</a><a href="#images">01 Images</a><a href="#seo">02 SEO</a><a href="#shopify">03 Shopify</a><a href="#auto">04 Amazon ops</a><a href="#storefront">05 Brand Store</a><a href="#store">06 Print shop store</a><a href="#motion">07 Motion</a><a href="#contact">Contact</a>
+    <a href="#top">Top</a><a href="#history">Experience</a><a href="#tools">Tools</a><a href="#images">01 Images</a><a href="#seo">02 SEO</a><a href="#shopify">03 Shopify</a><a href="#auto">04 Amazon ops</a><a href="#storefront">05 Brand Store</a><a href="#store">06 Print shop store</a><a href="#orders">07 Order automation</a><a href="#motion">08 Motion</a><a href="#contact">Contact</a>
   </nav>
 
   <!-- Experience -->
@@ -905,11 +910,74 @@ footer p { max-width: 74ch; }
     </div>
   </section>
 
+  <!-- 07 -->
+  <section class="slide s8" id="orders">
+    <div class="band">
+      <div class="band-grid">
+        <div class="lhs"><span class="num" aria-hidden="true">07</span><h2>Order-to-print automation</h2></div>
+        <div class="rhs"><span class="status">Demo, tested</span>
+          <p class="problem"><b>Goal.</b> In a custom print shop every order is retyped: into a folder, to the designer, to the supplier, onto a print sheet. This system does that paperwork. An order placed on a demo shop website becomes an order folder, is checked for print-ready files, checked against supplier stock, packed onto gang sheets, and shown to the print team in a small web app. A private sheet keeps the profit per order. People still design, print and ship.</p></div>
+      </div>
+      <div class="specs">
+        <div><span class="mono">Client</span><b>Inkfold, a demo London print shop made to prove the flow</b></div>
+        <div><span class="mono">Built with</span><b>Claude, n8n, Python, Google Drive and Sheets, Supabase</b></div>
+        <div><span class="mono">Status</span><b>Built and tested end to end on test orders. The supplier, costs and messages are demo.</b></div>
+      </div>
+    </div>
+    <div class="body">
+      <div class="block">
+        <div class="sub"><h3>The print team's app</h3><span class="mark built">Built</span></div>
+        <p class="lede2">Click any screen to open it full size. This is the working app with demo orders, not a live shop.</p>
+        <div class="gal"><figure class="tile"><button type="button" class="open" aria-label="Open full size: The print team's orders page, grouped by day, with status, gang sheet and a download button"><img src="img/inkfold/orders-board-thumb.jpg" data-full="img/inkfold/orders-board-full.jpg" alt="The print team's orders page, grouped by day, with status, gang sheet and a download button" loading="lazy"></button><figcaption><b>Print team orders</b> One day of orders, each with a status and its gang sheet.</figcaption></figure><figure class="tile"><button type="button" class="open" aria-label="Open full size: An order page with a six-step progress line, the gang sheet and the design details"><img src="img/inkfold/order-page-thumb.jpg" data-full="img/inkfold/order-page-full.jpg" alt="An order page with a six-step progress line, the gang sheet and the design details" loading="lazy"></button><figcaption><b>One order</b> Progress line, gang sheet download and the order details.</figcaption></figure><figure class="tile"><button type="button" class="open" aria-label="Open full size: A 22 by 48 inch gang sheet with labelled designs packed together, some rotated"><img src="img/inkfold/gang-sheet-thumb.jpg" data-full="img/inkfold/gang-sheet-full.jpg" alt="A 22 by 48 inch gang sheet with labelled designs packed together, some rotated" loading="lazy"></button><figcaption><b>Gang sheet</b> Three small orders sharing one sheet, each design labelled.</figcaption></figure><figure class="tile"><button type="button" class="open" aria-label="Open full size: The weekly sheets page listing sheets waiting to be printed with a Mark as printed button"><img src="img/inkfold/weekly-sheets-thumb.jpg" data-full="img/inkfold/weekly-sheets-full.jpg" alt="The weekly sheets page listing sheets waiting to be printed with a Mark as printed button" loading="lazy"></button><figcaption><b>Weekly sheets</b> What the print team printed, and what the week costs.</figcaption></figure></div>
+      </div>
+      <div class="block">
+        <div class="sub"><h3>From order to printed sheet</h3><span class="mark built">Built</span></div>
+        <ol class="flow" style="--cols:4">
+          <li><b>Order placed</b>The customer designs the item on the demo site and places the order. The artwork files go straight to private storage.<br><span class="who cust">Customer</span></li>
+          <li><b>Order folder</b>An n8n workflow creates the folder in Google Drive: the order details, a full preview of the order, the customer's designs, and an empty Print Ready folder.<br><span class="who auto">Automatic</span></li>
+          <li><b>Print-ready files</b>A designer prepares each design and saves it with a fixed name, such as D01 Front or D02 Left chest. An empty folder means the order waits for the customer.<br><span class="who person">Designer</span></li>
+          <li><b>Daily run</b>Every evening the system checks the files, checks stock with the supplier (a mock for now), drafts the messages and builds the supplier cart. Nothing is bought and nothing is sent without a person.<br><span class="who auto">Automatic</span></li>
+          <li><b>Gang sheets</b>Designs are packed 22 inches wide at 300 dpi, each with a label: order, item, colour, size and position. Each order gets its own sheet, and small orders share one.<br><span class="who auto">Automatic</span></li>
+          <li><b>Print team app</b>The team sees the orders, downloads the sheets and moves each order through its steps: sheet uploaded, items ordered, delivered, ready to ship, shipped.<br><span class="who person">Print team</span></li>
+          <li><b>Weekly record</b>When a sheet is printed it is marked, and the week's sheets and cost are totalled. There is no profit or pricing in the team's app.<br><span class="who person">Print team</span></li>
+          <li><b>Profit sheet</b>Each run updates a private Google Sheet with sale, costs, profit and margin per order and per week.<br><span class="who auto">Automatic</span></li>
+        </ol>
+      </div>
+      <div class="cols">
+        <div><h3>What is built and tested</h3><span class="mark built">Built</span>
+          <ul class="plain">
+            <li>Four n8n workflows: new order to Drive folder, signed upload links for large files, adding each file to the order, and the profit sheet update.</li>
+            <li>A Python engine for the file checks, supplier stock check, gang sheet packing (with rotation) and the daily report.</li>
+            <li>The print team's web app, with the order status steps and the weekly sheet record.</li>
+            <li>A copy of all the data in a database, so the app can later run from anywhere.</li>
+            <li>Checked on real test orders placed through the demo site, including files up to 20 MB and an order with 191 designs.</li>
+          </ul></div>
+        <div><h3>Rules built in</h3><span class="mark built">Built</span>
+          <ul class="plain">
+            <li>Out of stock: the manager is told and the order is skipped.</li>
+            <li>No usable design for 4 days: the system only proposes cancelling. A manager decides.</li>
+            <li>Customer messages are drafted, never sent.</li>
+            <li>The profit sheet is private and the print team never sees prices.</li>
+          </ul></div>
+        <div><h3>Still demo or planned</h3><span class="mark plan">Planned</span>
+          <ul class="plain">
+            <li>A real supplier connection and the real print price per square foot. The costs now are demo numbers.</li>
+            <li>Real WhatsApp messages, once a manager approves them.</li>
+            <li>A login for the print team and a page where a manager approves carts and cancellations.</li>
+            <li>Sending the delivery address and the non-image print files from the site.</li>
+          </ul></div>
+      </div>
+      <div class="block">
+        <p class="note">What I can build for your shop: the same flow around your own site, supplier and printer. The first step is mapping how an order moves in your shop today.</p>
+      </div>
+    </div>
+  </section>
+
   <!-- 06 -->
   <section class="slide s6" id="motion">
     <div class="band">
       <div class="band-grid">
-        <div class="lhs"><span class="num" aria-hidden="true">07</span><h2>Motion graphics</h2></div>
+        <div class="lhs"><span class="num" aria-hidden="true">08</span><h2>Motion graphics</h2></div>
         <div class="rhs"><span class="status">Built</span>
           <p class="problem"><b>What.</b> Short animated pieces for social and ads, built as code so every word, colour and frame is exact and can be changed by editing the script and rendering again. Two launch reels for my own studio, eSalex, are shown here.</p></div>
       </div>
