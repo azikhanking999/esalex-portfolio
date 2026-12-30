@@ -740,6 +740,11 @@ figure.tile.o2p-roll .open:hover { transform: none; box-shadow: none; }
 .cta-alt b { font-size: 1.08rem; white-space: nowrap; }
 .cta-more { margin-top: 8px; }
 .closing a.cta-mail, .closing a.cta-mail:hover { box-shadow: 0 8px 20px rgba(10, 14, 24, 0.18); }
+.s9 { --c: #405728; --on: #F7F4EA; --acc: #405728; --acc-on: #F7F4EA; }
+:root[data-theme="dark"] .s9 { --acc: #B5BC4C; --acc-on: #0F1115; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .s9 { --acc: #B5BC4C; --acc-on: #0F1115; } }
+.s9 .flow li::before { background: var(--acc); color: var(--acc-on); }
+.pills .p9 b { background: #405728; color: #F7F4EA; }
 </style>
 
 <div class="wrap">
@@ -779,13 +784,14 @@ figure.tile.o2p-roll .open:hover { transform: none; box-shadow: none; }
       <a class="p3" href="#shopify"><b>04</b>Sheet-to-Shopify tool</a><span class="op" aria-hidden="true">&rarr;</span>
       <a class="p4" href="#auto"><b>05</b>Amazon operations, building</a>
       <a class="p5" href="#storefront"><b>06</b>Pacron Brand Store</a>
-      <a class="p6" href="#store"><b>07</b>AI-run print shop store</a>
-      <a class="p7" href="#motion"><b>08</b>Motion graphics</a>
+      <a class="p9" href="#trivetum"><b>07</b>Trivetum brand and Store design</a>
+      <a class="p6" href="#store"><b>08</b>AI-run print shop store</a>
+      <a class="p7" href="#motion"><b>09</b>Motion graphics</a>
     </nav>
   </header>
 
   <nav class="snav" id="snav" aria-label="Jump to a section">
-    <a href="#top">Top</a><a href="#history">Experience</a><a href="#tools">Tools</a><a href="#orders">01 Order automation</a><a href="#images">02 Images</a><a href="#seo">03 SEO</a><a href="#shopify">04 Shopify</a><a href="#auto">05 Amazon ops</a><a href="#storefront">06 Brand Store</a><a href="#store">07 Print shop store</a><a href="#motion">08 Motion</a><a href="#contact">Contact</a>
+    <a href="#top">Top</a><a href="#history">Experience</a><a href="#tools">Tools</a><a href="#orders">01 Order automation</a><a href="#images">02 Images</a><a href="#seo">03 SEO</a><a href="#shopify">04 Shopify</a><a href="#auto">05 Amazon ops</a><a href="#storefront">06 Brand Store</a><a href="#trivetum">07 Trivetum</a><a href="#store">08 Print shop store</a><a href="#motion">09 Motion</a><a href="#contact">Contact</a>
   </nav>
 
   <!-- Experience -->
@@ -1265,11 +1271,63 @@ figure.tile.o2p-roll .open:hover { transform: none; box-shadow: none; }
     </div>
   </section>
 
+  <section class="slide s9" id="trivetum">
+    <div class="band">
+      <div class="band-grid">
+        <div class="lhs"><span class="num" aria-hidden="true">07</span><h2>Trivetum brand and Store design</h2></div>
+        <div class="rhs"><span class="status">Design</span>
+          <p class="problem"><b>Goal.</b> One clear look for Trivetum Naturals, a kola nut drinks brand, and an Amazon Store designed from it. The brand guidelines came first: 28 sections that cover the logo, colour, type, photography, packaging and Amazon rules. The five Store pages were then designed from the same rules.</p></div>
+      </div>
+      <div class="specs">
+        <div><span class="mono">Brand</span><b>Trivetum Naturals: Kola Coffee, Kola Mix and Kola Pod</b></div>
+        <div><span class="mono">Built with</span><b>Claude, the AI image system, Higgsfield, HTML and CSS</b></div>
+        <div><span class="mono">Status</span><b>Guidelines version 2.0 finished. Store designed for desktop and phone, not live on Amazon yet.</b></div>
+      </div>
+    </div>
+    <div class="body">
+      <div class="block">
+        <div class="sub"><h3>The guidelines and the Store pages</h3><span class="mark built">Built</span></div>
+        <p class="lede2">Click any image to open it full size. The first eight are from the brand guidelines, the last four are Store pages.</p>
+        <div class="gal wide"><figure class="tile wide"><button type="button" class="open" aria-label="Open full size: Brand guidelines cover"><img src="img/trivetum/cover-thumb.jpg" data-full="img/trivetum/cover-full.jpg" alt="Brand guidelines cover" loading="lazy"></button><figcaption><b>Brand guidelines cover</b> Kola Coffee leads the book.</figcaption></figure><figure class="tile wide"><button type="button" class="open" aria-label="Open full size: The brand at a glance"><img src="img/trivetum/glance-thumb.jpg" data-full="img/trivetum/glance-full.jpg" alt="The brand at a glance" loading="lazy"></button><figcaption><b>The brand at a glance</b> Logo, colours, type and tone on one page.</figcaption></figure><figure class="tile wide"><button type="button" class="open" aria-label="Open full size: One nut, three products"><img src="img/trivetum/range-thumb.jpg" data-full="img/trivetum/range-full.jpg" alt="One nut, three products" loading="lazy"></button><figcaption><b>One nut, three products</b> One colour for each product.</figcaption></figure><figure class="tile wide"><button type="button" class="open" aria-label="Open full size: Logo rules"><img src="img/trivetum/logo-thumb.jpg" data-full="img/trivetum/logo-full.jpg" alt="Logo rules" loading="lazy"></button><figcaption><b>Logo rules</b> Clear space, colour versions and what not to do.</figcaption></figure><figure class="tile wide"><button type="button" class="open" aria-label="Open full size: Colour system"><img src="img/trivetum/colour-thumb.jpg" data-full="img/trivetum/colour-full.jpg" alt="Colour system" loading="lazy"></button><figcaption><b>Colour system</b> The pack colours, each given a job.</figcaption></figure><figure class="tile wide"><button type="button" class="open" aria-label="Open full size: Big type"><img src="img/trivetum/bigtype-thumb.jpg" data-full="img/trivetum/bigtype-full.jpg" alt="Big type" loading="lazy"></button><figcaption><b>Big type</b> One word, as large as the surface.</figcaption></figure><figure class="tile wide"><button type="button" class="open" aria-label="Open full size: Photography"><img src="img/trivetum/photo-thumb.jpg" data-full="img/trivetum/photo-full.jpg" alt="Photography" loading="lazy"></button><figcaption><b>Photography</b> Hard morning light and real ingredients.</figcaption></figure><figure class="tile wide"><button type="button" class="open" aria-label="Open full size: Out in the world"><img src="img/trivetum/touch-thumb.jpg" data-full="img/trivetum/touch-full.jpg" alt="Out in the world" loading="lazy"></button><figcaption><b>Out in the world</b> Billboard, bag, cup and box.</figcaption></figure><figure class="tile wide"><button type="button" class="open" aria-label="Open full size: Amazon Store, Home page"><img src="img/trivetum/store-home-thumb.jpg" data-full="img/trivetum/store-home-full.jpg" alt="Amazon Store, Home page" loading="lazy"></button><figcaption><b>Amazon Store, Home page</b> Desktop design for the Store home page.</figcaption></figure><figure class="tile wide"><button type="button" class="open" aria-label="Open full size: Amazon Store, Kola Coffee page"><img src="img/trivetum/store-coffee-thumb.jpg" data-full="img/trivetum/store-coffee-full.jpg" alt="Amazon Store, Kola Coffee page" loading="lazy"></button><figcaption><b>Amazon Store, Kola Coffee page</b> Product page with three steps and serving facts.</figcaption></figure><figure class="tile wide"><button type="button" class="open" aria-label="Open full size: Amazon Store, Kola Pods page"><img src="img/trivetum/store-pods-thumb.jpg" data-full="img/trivetum/store-pods-full.jpg" alt="Amazon Store, Kola Pods page" loading="lazy"></button><figcaption><b>Amazon Store, Kola Pods page</b> Same system in the Pod colour.</figcaption></figure><figure class="tile wide"><button type="button" class="open" aria-label="Open full size: Amazon Store, Why Kola page"><img src="img/trivetum/store-why-thumb.jpg" data-full="img/trivetum/store-why-full.jpg" alt="Amazon Store, Why Kola page" loading="lazy"></button><figcaption><b>Amazon Store, Why Kola page</b> The story page.</figcaption></figure></div>
+      </div>
+      <div class="block">
+        <div class="sub"><h3>How it was made</h3><span class="mark built">Built</span></div>
+        <ol class="flow" style="--cols:4">
+          <li><b>Research</b>The category, the existing packs and how good Amazon Stores are laid out.<br><span class="who auto">Claude</span></li>
+          <li><b>Guidelines</b>A web brand book: logo rules, one colour for each product, big type, icons, photo style, motion and packaging.<br><span class="who auto">Claude</span></li>
+          <li><b>Images</b>Product scenes, ingredient shots and silent loops made with the AI image system from the real packs.<br><span class="who auto">Image system</span></li>
+          <li><b>Store design</b>Five pages drawn to Amazon's Store sizes, for desktop and phone, then reviewed and changed round by round.<br><span class="who person">Checked by a person</span></li>
+        </ol>
+      </div>
+      <div class="cols">
+        <div><h3>What the guidelines cover</h3><span class="mark built">Built</span>
+          <ul class="plain">
+            <li>Story, positioning and voice.</li>
+            <li>Logo, product lockups, colour pairs and type.</li>
+            <li>Icons, botanical drawings, photography and motion.</li>
+            <li>Packaging, mockups, Amazon images, A+ and social posts.</li>
+          </ul></div>
+        <div><h3>What the Store design has</h3><span class="mark built">Built</span>
+          <ul class="plain">
+            <li>Five pages: Home, Kola Coffee, Kola Mix, Kola Pods and Why Kola.</li>
+            <li>Silent video loops, a comparison chart and a shoppable image.</li>
+            <li>A desktop and a phone version of every page.</li>
+          </ul></div>
+        <div><h3>What I can do for your brand</h3>
+          <ul class="plain">
+            <li>Brand guidelines your team and your designers can follow.</li>
+            <li>A Store design made from those rules, ready to build in Amazon.</li>
+            <li>Listing images and A+ content in the same look.</li>
+          </ul></div>
+      </div>
+    </div>
+  </section>
+
 <!-- 06 -->
   <section class="slide s5" id="store">
     <div class="band">
       <div class="band-grid">
-        <div class="lhs"><span class="num" aria-hidden="true">07</span><h2>AI-run print shop store</h2></div>
+        <div class="lhs"><span class="num" aria-hidden="true">08</span><h2>AI-run print shop store</h2></div>
         <div class="rhs"><span class="status">In progress</span>
           <p class="problem"><b>Goal.</b> Lev Impressions is a custom apparel print shop in Miami. It needs an online store that stays stocked from its supplier, lets customers design their own products, and hands every order to the right team without anyone retyping it. The site is created and managed with AI. The site, catalog and design studio are built. The order flow and the AI assistant below are the plan.</p></div>
       </div>
@@ -1329,7 +1387,7 @@ figure.tile.o2p-roll .open:hover { transform: none; box-shadow: none; }
   <section class="slide s6" id="motion">
     <div class="band">
       <div class="band-grid">
-        <div class="lhs"><span class="num" aria-hidden="true">08</span><h2>Motion graphics</h2></div>
+        <div class="lhs"><span class="num" aria-hidden="true">09</span><h2>Motion graphics</h2></div>
         <div class="rhs"><span class="status">Built</span>
           <p class="problem"><b>What.</b> Short animated pieces for social and ads, built as code so every word, colour and frame is exact and can be changed by editing the script and rendering again. Two launch reels for my own studio, eSalex, are shown here.</p></div>
       </div>
